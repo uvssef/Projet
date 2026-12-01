@@ -17,8 +17,9 @@ import java.util.Date;
 @Builder
 public class BankAccount {
     @Id
-    public Long id;
+    public String id;
     private Date createdAd;
+
     private double balence;
     private String type;
     private long customerId;

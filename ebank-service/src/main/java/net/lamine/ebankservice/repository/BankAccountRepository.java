@@ -7,5 +7,5 @@ import java.util.List;
 
 public interface BankAccountRepository extends JpaRepository<BankAccount , String> {
 
-    List<BankAccount> findbyCustomerId(Long id);
+    List<BankAccount> findByCustomerId(Long id);
 }

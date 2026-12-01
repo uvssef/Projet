@@ -4,7 +4,9 @@ import net.lamine.ebankservice.entites.BankAccount;
 import net.lamine.ebankservice.repository.BankAccountRepository;
 import org.springframework.stereotype.Service;
 
+import java.util.Date;
 import java.util.List;
+import java.util.UUID;
 
 @Service
 public class EbankService {
@@ -23,6 +25,9 @@ private BankAccountRepository bankAccountRepository;
     }
 
     public BankAccount save(BankAccount bankAccount){
+        bankAccount.setId(UUID.randomUUID().toString());
+        bankAccount.setCreatedAd(new Date());
+
         return bankAccountRepository.save(bankAccount);
     }
 

@@ -16,7 +16,7 @@ public class CustomerRestController {
     }
 
     @GetMapping("/customers")
-    public List<Customer> getAllConstumers(){
+    public List<Customer> getAllCustomers(){
         return customerService.getAllConstumers();
     }
     @GetMapping("/customers/{id}")
